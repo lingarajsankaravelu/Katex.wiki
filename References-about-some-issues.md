@@ -1,0 +1,1 @@
+Welcome to the Katex wiki![Android N+ os specific error java.lang.NoClassDefFoundError: Failed resolution of: Landroid/webkit/RenderProcessGoneDetail ](https://bugs.chromium.org/p/chromium/issues/detail?id=791099)
